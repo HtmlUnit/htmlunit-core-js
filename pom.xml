@@ -4,7 +4,7 @@
     <modelVersion>4.0.0</modelVersion>
     <groupId>org.htmlunit</groupId>
     <artifactId>htmlunit-core-js</artifactId>
-    <version>5.9.0</version>
+    <version>5.10.0</version>
     <name>HtmlUnit JavaScript Engine</name>
     <organization>
         <name>HtmlUnit</name>
@@ -36,16 +36,16 @@
         <central-publishing.version>0.12.0</central-publishing.version>
         <build-helper-plugin.version>3.8.0</build-helper-plugin.version>
         <clean-plugin.version>3.5.0</clean-plugin.version>
-        <build-helper-plugin.version>3.8.0</build-helper-plugin.version>
+        <build-helper-plugin.version>3.9.0</build-helper-plugin.version>
         <gpg-plugin.version>3.2.8</gpg-plugin.version>
         <enforcer-plugin.version>3.7.0</enforcer-plugin.version>
         <compiler-plugin.version>3.16.0</compiler-plugin.version>
         <jar-plugin.version>3.5.1</jar-plugin.version>
         <release-plugin.version>3.3.1</release-plugin.version>
-        <resources-plugin.version>3.3.1</resources-plugin.version> <!--jdoc fails with newer versions-->
+        <resources-plugin.version>3.5.0</resources-plugin.version> <!--jdoc fails with newer versions-->
         <source-plugin.version>3.4.0</source-plugin.version>
         <javadoc-plugin.version>3.12.0</javadoc-plugin.version>
-        <surefire-plugin.version>3.6.1</surefire-plugin.version>
+        <surefire-plugin.version>3.7.0</surefire-plugin.version>
     </properties>
 
     <build>
@@ -273,7 +273,7 @@
               <executions>
                 <execution>
                   <id>replace-souce</id>
-                  <phase>process-sources</phase>
+                  <phase>generate-sources</phase>
                   <goals>
                     <goal>replace</goal>
                   </goals>
