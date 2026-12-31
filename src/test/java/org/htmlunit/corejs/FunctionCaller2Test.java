@@ -113,8 +113,8 @@ public class FunctionCaller2Test {
                         + "res";
 
         Utils.assertWithAllModes(
-                "function/function get caller() {\n    [native code]\n}"
-                        + " function/function set caller() {\n    [native code]\n}"
+                "function/function get caller() {\n\t[native code]\n}"
+                        + " function/function set caller() {\n\t[native code]\n}"
                         + " W-undefined C-true E-false",
                 code);
     }

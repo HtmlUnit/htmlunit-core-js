@@ -408,7 +408,7 @@
 
                       <replacement>
                         <token>cx\.hasFeature\(Context\.FEATURE_OLD_UNDEF_NULL_THIS\)</token>
-                        <value>/* HtmlUnit cx.hasFeature\(#Context.FEATURE_OLD_UNDEF_NULL_THIS\) */ true</value>
+                        <value>/* HtmlUnit cx.hasFeature\(#Context.FEATURE_OLD_UNDEF_NULL_THIS\) */ false</value>
                       </replacement>
                       <replacement>
                         <token>cx\.hasFeature\(Context\.FEATURE_STRICT_MODE\)</token>
